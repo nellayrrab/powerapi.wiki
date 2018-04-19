@@ -14,6 +14,10 @@ Maven plugin for Netbeans
 The above plugins are available under tools>Plugins, search for "scala" and "maven" and download results
 
 ###Creating a Maven Project
+Once you have successfully installed your plugins, create a new Maven project by selecting Maven from file>New Project as shown below:
+
+
+
 
 
 
