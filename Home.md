@@ -166,3 +166,5 @@ The POM.xml file contains all the information necessary to help build the projec
             <type>jar</type>
         </dependency>
     </dependencies>`
+### Notes
+To test the project, please use the example code provided in ProCFSAppMonitor.java from the examples folder 
