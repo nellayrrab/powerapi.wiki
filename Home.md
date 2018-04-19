@@ -22,21 +22,9 @@ Enter your project name then click finish
 ### POM.xml
 The POM.xml file contains all the information necessary to help build the project, to edit the POM, simply navigate to project files add double click the POM.xml. Below is a sample POM file you can use to build the project:
 
-`<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-    <modelVersion>4.0.0</modelVersion>
-    <groupId>com.sacha</groupId>
-    <artifactId>mavenproject2</artifactId>
-    <version>1.0-SNAPSHOT</version>
-    <packaging>jar</packaging>
-    <properties>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.source>1.7</maven.compiler.source>
-        <maven.compiler.target>1.7</maven.compiler.target>
-    </properties>
-    <build>
-         
-       <plugins>  
+`
+ <build>       
+      <plugins>  
         <plugin>  
          <groupId>org.codehaus.mojo</groupId>  
          <artifactId>exec-maven-plugin</artifactId>  
@@ -48,7 +36,7 @@ The POM.xml file contains all the information necessary to help build the projec
             <goal>java</goal>  
            </goals>  
            <configuration>  
-            <mainClass>com.sacha.mavenproject2.mainClass</mainClass>  
+            <mainClass>com.packagename.yourproject.yourMainClass</mainClass>  
             <arguments>  
              <argument>arg0</argument>  
              <argument>arg1</argument>  
